@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持 · 爪印日记-猫语照护</title>
+  <meta name="description" content="爪印日记-猫语照护技术支持：常见问题、权限说明、数据导出与反馈方式。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g fill="#FFF3E4">
+            <ellipse cx="430" cy="360" rx="70" ry="92" transform="rotate(-20 430 360)"/>
+            <ellipse cx="594" cy="360" rx="70" ry="92" transform="rotate(20 594 360)"/>
+            <ellipse cx="300" cy="450" rx="58" ry="76" transform="rotate(-55 300 450)"/>
+            <ellipse cx="724" cy="450" rx="58" ry="76" transform="rotate(55 724 450)"/>
+            <rect x="330" y="480" width="364" height="260" rx="110"/>
+          </g>
+          <g fill="#FF7A6B">
+            <rect x="420" y="560" width="184" height="22" rx="11"/>
+            <rect x="420" y="620" width="184" height="22" rx="11"/>
+          </g>
+        </svg>
+        <span>爪印日记</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="privacy.html">隐私政策</a>
+        <a href="terms.html">用户条款</a>
+        <a href="support.html" class="active">技术支持</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">技术支持</h1>
+    <p class="page-lead">当前版本 v1.0.0 · 需要 iOS 17.0 或更高版本 · 仅支持 iPhone</p>
+
+    <h2>常见问题</h2>
+
+    <details class="card">
+      <summary><strong>飞行模式下还能用吗？</strong></summary>
+      <p>可以。本应用为纯本地离线设计，不发起任何网络请求。建档、内置音频播放、自录、屏幕互动、照护提醒、导出图片与 CSV 均可在飞行模式下完整使用。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>为什么没有收到周期提醒？</strong></summary>
+      <p>请依次检查：① 是否在「设置」中为爪印日记开启了通知权限；② 提醒开关是否打开、下次触发时间是否正确；③ 设备是否处于勿扰模式或低电量模式。若通知权限曾被拒绝，可到应用「设置」页点击「去系统设置开启通知」。通知权限被拒时，照护台账仍可正常记录。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>麦克风或相册权限被拒绝了怎么办？</strong></summary>
+      <p>前往 iPhone「设置 → 爪印日记-猫语照护」，将麦克风或相册权限改为允许后返回应用即可。拒绝权限不会影响其他功能；麦克风仅在点击录音时申请，相册权限仅在保存或选取图片时申请。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>「通用」是什么意思？</strong></summary>
+      <p>猫语与照护页顶部的宠物选择条首项是「通用」。选择「通用」后新增的录音、提醒或照护事件不限定某只宠物，在「通用」和任意具体宠物下都能看到；选择某只宠物时，会同时显示该宠物的数据与通用数据。删除某只宠物时，通用数据不会被删除。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>换手机后数据怎么迁移？</strong></summary>
+      <p>本应用无账号与云同步，数据不会自动迁移到新设备。你可以在旧设备的照护页导出 CSV、在时间线导出 PNG 长图自行留存；自录音频文件保存在应用沙盒中，无法通过本应用直接导出为独立音频文件。删除或卸载旧设备上的应用前请确认已做好备份。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>如何导出或清空全部数据？</strong></summary>
+      <p>照护页与时间线支持导出 CSV（UTF-8 BOM，Excel 可直接打开中文）与 PNG 长图；设置页提供「导出全部 CSV」。如需彻底清除，在设置页点击「清空全部本地数据」并二次确认，将删除本地数据库、全部自录音频并取消所有已排程通知，操作不可恢复。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>收费方式是什么？有内购或订阅吗？</strong></summary>
+      <p>本应用在中国大陆 App Store 以 ¥1 付费下载，一次买断全部功能。没有内购、订阅、广告或恢复购买流程；下载与付款由 Apple 处理。</p>
+    </details>
+
+    <details class="card">
+      <summary><strong>支持 iPad 吗？</strong></summary>
+      <p>当前版本仅支持 iPhone，需要 iOS 17.0 或更高版本。</p>
+    </details>
+
+    <h2>联系与反馈</h2>
+    <div class="card">
+      <p>遇到问题时，欢迎发送邮件至 <a href="mailto:support@example.com">support@example.com</a>（此为占位邮箱，上线前请替换为真实联系地址）。为便于定位，请在邮件中附上：</p>
+      <ul>
+        <li>App 版本（设置页可查看，当前 v1.0.0）与 iOS 版本；</li>
+        <li>设备型号（如 iPhone 17）；</li>
+        <li>问题出现的具体步骤与现象（如有截图请一并附上）；</li>
+        <li>请勿发送身份证号、手机号、密码等敏感个人信息——本应用不需要也不会收集这些信息。</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      本应用不提供宠物疾病诊断、治疗或用药建议；宠物健康问题请咨询执业兽医。
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-nav">
+      <a href="index.html">首页</a>
+      <a href="privacy.html">隐私政策</a>
+      <a href="terms.html">用户条款</a>
+      <a href="support.html">技术支持</a>
+    </div>
+    <div>© 2026 爪印日记-猫语照护 · 全部数据仅存本机</div>
+  </footer>
+</body>
+</html>
